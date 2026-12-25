@@ -1,5 +1,7 @@
 # FrotaLogIA
 
+**Página da ferramenta:** https://biazin.com.br/ferramentas/frotalogia/
+
 Logística de transporte em tempo real, **por cliente**: cada empresa vê a própria rede, com todos os veículos na estrada e nos centros de distribuição (CDs).
 
 - **Mapa** (MapLibre GL) com os veículos animados e os CDs. Cada CD mostra quantos veículos estão no pátio e quantos estão a caminho.
